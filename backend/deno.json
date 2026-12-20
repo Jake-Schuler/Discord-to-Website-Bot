@@ -5,6 +5,6 @@
   "imports": {
     "discord.js": "npm:discord.js@^14.16.3",
     "dotenv": "npm:dotenv@^16.4.7",
-    "express": "npm:express@^4.21.2"
+    "express": "npm:express@^5.0.0"
   }
 }
