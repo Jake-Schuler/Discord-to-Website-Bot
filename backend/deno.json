@@ -4,7 +4,7 @@
   },
   "imports": {
     "discord.js": "npm:discord.js@^14.16.3",
-    "dotenv": "npm:dotenv@^16.4.7",
+    "dotenv": "npm:dotenv@^18.0.0",
     "express": "npm:express@^4.21.2"
   }
 }
